@@ -11,6 +11,47 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-WV3CXKBR');</script>
 <!-- End Google Tag Manager -->
+<!-- OpenAI Ads Measurement Pixel -->
+<script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () {
+      q.q.push(arguments);
+    };
+    q.q = [];
+    w.oaiq = q;
+    var js = d.createElement(s);
+    js.async = true;
+    js.src = u;
+    var f = d.getElementsByTagName(s)[0];
+    f.parentNode.insertBefore(js, f);
+  })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+
+  oaiq("init", {
+    pixelId: "Lw1xDGLgEFgx2eCLDUugdJ",
+  });
+
+  // PageView: Pixel (navegador) + API de Conversões (servidor), mesmo event_id para deduplicar
+  (function () {
+    var id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+      : "pv_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10);
+    oaiq("measure", "page_viewed", { type: "contents" }, { event_id: id });
+    try {
+      var p = new URLSearchParams(location.search).getAll("oppref");
+      fetch("/api/oai-event", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        keepalive: true,
+        body: JSON.stringify({
+          event_id: id,
+          source_url: location.href,
+          oppref: p.length === 1 ? p[0] : ""
+        })
+      }).catch(function () {});
+    } catch (e) {}
+  })();
+</script>
+<!-- End OpenAI Ads Measurement Pixel -->
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
