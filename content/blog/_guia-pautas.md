@@ -142,6 +142,186 @@ Todos vêm do site. Não inventar outros. Sempre manter o aviso: "Resultados de 
 - **Argumentos a favor da Oxford (case):** mais de 50 lojas reestruturadas e atuação em múltiplos canais (Meta, Google, TikTok, Pinterest, e-mail, WhatsApp). Evitar prometer ganho de conversão atribuído à troca de plataforma, pois o site não traz esse dado.
 - **CTA:** "Está pensando em trocar de plataforma? Antes, descubra se o problema está mesmo nela. Na Sessão Estratégica gratuita, a Oxford avalia a operação da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
 
+### 12. Pix e checkout
+
+**Título sugerido:** Pix, cartão e checkout: onde a sua loja perde o cliente na hora de pagar
+
+- **Tese principal:** o Pix já é o meio de pagamento mais usado nas lojas da Nuvemshop (51% dos pedidos pagos em outubro de 2026, contra 44% do cartão, segundo o Radar do E-commerce D2C), mas o cartão ainda concentra boa parte do faturamento. Checkout longo, frete revelado tarde e poucas formas de pagamento são perdas de venda que o anúncio não resolve. Tratar os números como referência de uma plataforma.
+- **Como a Oxford resolve:** análise da página e do caminho de compra junto com o rastreamento, para achar em que etapa o cliente sai, e testes controlados de ofertas e comunicação de frete e prazo.
+- **Argumentos a favor da Oxford (case):** case de Receita (+27% de conversão, 3,14% de conversão). Não atribuir o ganho ao checkout, pois o site não traz esse detalhe.
+- **CTA:** "Muita gente começa a comprar e não termina? Na Sessão Estratégica gratuita, a Oxford mostra em que etapa a sua loja perde clientes. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 13. Frete grátis sem comer a margem
+
+**Título sugerido:** Frete grátis: como oferecer sem transformar a margem em prejuízo
+
+- **Tese principal:** lojas com frete grátis faturaram em média 5,74 vezes mais que as sem a estratégia (Radar Nuvemshop, setembro de 2026), mas é um dado correlacional: lojas maiores tendem a oferecer mais. O frete grátis precisa ser calculado: valor mínimo do pedido, absorção no preço ou só em regiões. Mostrar uma conta simples de margem.
+- **Como a Oxford resolve:** custo e margem por produto para decidir a regra de frete, e testes controlados de ofertas (frete grátis a partir de X, kits) antes de aplicar na loja toda.
+- **Argumentos a favor da Oxford (case):** case de Receita (+21,6% no valor médio do pedido, R$187,86) como exemplo de ticket subindo com a oferta certa.
+- **CTA:** "Frete grátis aumenta a venda, mas sobra margem? Na Sessão Estratégica gratuita, a Oxford ajuda a desenhar a oferta que cabe na conta da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 14. Ticket médio
+
+**Título sugerido:** Como aumentar o ticket médio sem aumentar o preço
+
+- **Tese principal:** em levantamento do primeiro semestre de 2026 (Confi/Neotrust/Aftersale), o ticket médio do e-commerce caiu 13,3% enquanto os pedidos cresceram 34,8%. Vender mais pedidos menores aperta a margem. Alavancas: kits, compre junto, valor mínimo para frete grátis, upsell no checkout.
+- **Como a Oxford resolve:** frente de inovação comercial (kits, exclusividades, condições para a base) apoiada em dado de margem por produto.
+- **Argumentos a favor da Oxford (case):** case de Receita: +21,6% no valor médio do pedido e +32,2% de receita no período.
+- **CTA:** "Sua loja vende mais pedidos, mas fatura pouco por cliente? Na Sessão Estratégica gratuita, a Oxford mostra onde aumentar o valor de cada venda. Quero meu plano: https://www.oxfordmkt.com/#sessao"
+
+### 15. LTV e recompra
+
+**Título sugerido:** LTV no e-commerce: quanto um cliente vale e como fazer ele voltar
+
+- **Tese principal:** com o custo de aquisição em alta, o lucro mora na segunda e na terceira compra. Explicar LTV em linguagem de negócio (ticket médio x frequência x tempo de relacionamento) e como usar para definir quanto se pode pagar para conquistar um cliente.
+- **Como a Oxford resolve:** gestão de CRM, e-mail marketing e remarketing para o cliente voltar sem a loja pagar por um novo anúncio.
+- **Argumentos a favor da Oxford (case):** case de Remarketing (R$8,36 de custo por venda contra R$51,46 na campanha de presentes) e case de Escala sustentada (R$3,1 mi no acumulado anual).
+- **CTA:** "Quantos clientes compram só uma vez? Na Sessão Estratégica gratuita, a Oxford desenha o plano de recompra da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 16. Google Shopping e Performance Max
+
+**Título sugerido:** Google Shopping e Performance Max: o que arrumar no feed antes de investir
+
+- **Tese principal:** campanhas de produtos do Google dependem de um feed completo no Merchant Center (títulos, imagens, preço, frete). Feed ruim limita a campanha, não importa a verba. Seguir a documentação oficial do Google e tratar números de ganho de fornecedores com cautela.
+- **Como a Oxford resolve:** atuação em múltiplos canais (Meta, Google, TikTok, Pinterest), com estruturação da conta e rastreamento antes da ativação.
+- **Argumentos a favor da Oxford (case):** mais de R$3 mi investidos em anúncios e mais de 50 lojas reestruturadas. Não citar resultado específico de Google, pois o site não traz esse dado.
+- **CTA:** "Quer vender também por quem já está procurando o produto? Na Sessão Estratégica gratuita, a Oxford avalia a sua conta e o seu feed. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 17. Loja no celular
+
+**Título sugerido:** Sua loja converte no celular? 7 pontos para revisar hoje
+
+- **Tese principal:** o cliente compara preço e compra pelo smartphone, então página lenta, botão difícil de tocar e formulário longo derrubam a conversão. Checklist prático: velocidade (meta de abrir em menos de 2 segundos, como referência), fotos, botão de compra visível, frete na página do produto, checkout simples.
+- **Como a Oxford resolve:** páginas, oferta e comunicação de frete e prazo preparadas para converter, com testes controlados.
+- **Argumentos a favor da Oxford (case):** case de Receita (conversão de 3,14%, +27%).
+- **CTA:** "Tem visita no celular e pouca compra? Na Sessão Estratégica gratuita, a Oxford mostra o que travar a conversão da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 18. Social commerce e tráfego das redes
+
+**Título sugerido:** Instagram, TikTok e WhatsApp: como vender a partir das redes sem depender só de anúncio
+
+- **Tese principal:** as redes respondem por 44,14% do tráfego das lojas da Yampi (relatório da plataforma, tratar como referência). Quem vende pelas redes precisa conectar conteúdo, link, checkout e atendimento no WhatsApp.
+- **Como a Oxford resolve:** conteúdo e criativos com estratégia de mensagem, canais de venda e retenção (e-mail e WhatsApp) trabalhando juntos.
+- **Argumentos a favor da Oxford (case):** atuação em Meta, TikTok, Pinterest, e-mail e WhatsApp, e mais de 50 lojas reestruturadas.
+- **CTA:** "Suas redes geram seguidores ou vendas? Na Sessão Estratégica gratuita, a Oxford mostra como transformar atenção em pedido. Quero meu plano: https://www.oxfordmkt.com/#sessao"
+
+### 19. SEO e respostas de IA (GEO)
+
+**Título sugerido:** Como aparecer no Google e nas respostas do ChatGPT: SEO e GEO para e-commerce
+
+- **Tese principal:** além de ranquear no Google, a loja precisa ser citada por assistentes de IA. Conteúdo que responde perguntas reais (como limpar, como escolher, qual a diferença) alimenta os dois. Prazo realista: orgânico leva meses, não semanas. A Oxford pode citar o próprio blog e o llms.txt do site como exemplo.
+- **Como a Oxford resolve:** conteúdo com estratégia, dentro de um plano que não depende só de mídia paga.
+- **Argumentos a favor da Oxford (case):** mais de 50 lojas reestruturadas e case de Escala sustentada (981.745 sessões, +484%).
+- **CTA:** "Sua loja depende só do anúncio para ser encontrada? Na Sessão Estratégica gratuita, a Oxford desenha com você um plano com mais previsibilidade. Quero meu plano: https://www.oxfordmkt.com/#sessao"
+
+### 20. SEO de categoria e produto
+
+**Título sugerido:** SEO para página de categoria e de produto: o básico que traz venda de graça
+
+- **Tese principal:** a página de categoria costuma ser a mais valiosa para busca de compra. Título, descrição, texto útil, links internos e perguntas frequentes. Evitar copiar a descrição do fabricante.
+- **Como a Oxford resolve:** análise do e-commerce como um todo (mercado, persona, concorrentes, rastreamento e página) antes de recomendar mudanças.
+- **Argumentos a favor da Oxford (case):** case de Escala sustentada (+484% em sessões no acumulado anual). Não prometer ranqueamento.
+- **CTA:** "Quer que a sua loja seja encontrada por quem já quer comprar? Na Sessão Estratégica gratuita, a Oxford avalia a sua operação. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 21. Calendário comercial 2027
+
+**Título sugerido:** Calendário de datas para e-commerce em 2027: o que planejar a partir de janeiro
+
+- **Tese principal:** depois da Black Friday, janeiro é o momento de planejar o ano: Dia do Consumidor, Dia das Mães, Dia dos Pais, Dia dos Namorados, Black Friday e Natal. Planejar estoque, margem e verba com antecedência de 30 a 60 dias para cada data. Verificar as datas de 2027 antes de publicar.
+- **Como a Oxford resolve:** estudo de mercado e das ofertas antes da primeira campanha e relatórios de faturamento, custo por venda e margem.
+- **Argumentos a favor da Oxford (case):** case de Remarketing (R$8,36 de custo por venda), público mais barato em datas de alta disputa.
+- **CTA:** "Quer entrar em 2027 com o ano planejado? Na Sessão Estratégica gratuita, a Oxford mostra o plano para o momento da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 22. Teste controlado de anúncios
+
+**Título sugerido:** Como testar anúncios sem desperdiçar verba: um método simples de 4 passos
+
+- **Tese principal:** testar várias coisas ao mesmo tempo não ensina nada. Um teste por vez, com hipótese, orçamento e prazo definidos, e registro do aprendizado.
+- **Como a Oxford resolve:** frente de testes controlados, com aprendizado documentado a cada teste.
+- **Argumentos a favor da Oxford (case):** "Você não paga para alguém aprender do zero." Complementar com o case de Receita (+27% de conversão).
+- **CTA:** "Quer parar de testar no escuro? Na Sessão Estratégica gratuita, a Oxford mostra o que testar primeiro na sua conta. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 23. Estrutura de campanhas por funil
+
+**Título sugerido:** Público frio, morno e quente: como organizar suas campanhas de anúncios
+
+- **Tese principal:** misturar quem nunca viu a loja com quem abandonou o carrinho distorce o custo e o resultado. Separar campanhas por momento do cliente e ler cada uma com o seu critério.
+- **Como a Oxford resolve:** estruturação de contas antes da ativação, com rastreamento e remarketing.
+- **Argumentos a favor da Oxford (case):** case de Remarketing (R$16,88 de venda para cada R$1 investido, ROAS reportado pela Meta; campanha de teste).
+- **CTA:** "Suas campanhas estão misturadas? Na Sessão Estratégica gratuita, a Oxford avalia a estrutura da sua conta. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 24. Remarketing por janela de tempo
+
+**Título sugerido:** Remarketing: quanto tempo depois da visita você ainda deve anunciar?
+
+- **Tese principal:** quem visitou ontem e quem visitou há 30 dias são públicos diferentes, com mensagens e orçamentos diferentes. Mostrar uma sequência simples (1 a 3 dias, 4 a 14, 15 a 30) como exemplo, não como regra.
+- **Como a Oxford resolve:** remarketing para quem visitou e abandonou, e-mail e WhatsApp.
+- **Argumentos a favor da Oxford (case):** case de Remarketing (custo por venda de R$8,36, conversão de 14,29%).
+- **CTA:** "Quem visitou a sua loja e sumiu volta com a mensagem certa. Na Sessão Estratégica gratuita, a Oxford desenha o plano de remarketing da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 25. Quanto investir em tráfego
+
+**Título sugerido:** Quanto investir em tráfego pago? Como calcular a partir da margem
+
+- **Tese principal:** não existe percentual mágico. A conta parte da margem de contribuição, do custo por venda máximo que a loja suporta e do capital de giro. Mostrar um exemplo numérico fictício, identificado como ilustração.
+- **Como a Oxford resolve:** decisão por dados, com metas, indicadores e custo e margem por produto.
+- **Argumentos a favor da Oxford (case):** case de Escala (R$340.910 em vendas em 30 dias, +23%).
+- **CTA:** "Quanto sua loja pode investir sem perder margem? Na Sessão Estratégica gratuita, a Oxford faz essa conta com você. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 26. Curva ABC de produtos
+
+**Título sugerido:** Curva ABC: quais produtos merecem verba de anúncio e quais merecem estoque menor
+
+- **Tese principal:** poucos produtos costumam responder pela maior parte do faturamento. Cruzar a curva ABC com margem e giro mostra o que escalar, o que manter e o que parar de anunciar.
+- **Como a Oxford resolve:** dado de custo e margem por produto para decidir o que escalar.
+- **Argumentos a favor da Oxford (case):** case de Escala, com ressalva de que estoque e margem do cliente influenciam o resultado.
+- **CTA:** "Não sabe quais produtos vale escalar? Na Sessão Estratégica gratuita, a Oxford ajuda a identificar onde investir primeiro. Quero meu plano: https://www.oxfordmkt.com/#sessao"
+
+### 27. Fluxos automáticos de e-mail
+
+**Título sugerido:** 5 e-mails automáticos que toda loja virtual deveria ter
+
+- **Tese principal:** boas-vindas, carrinho abandonado, pós-compra, recompra e reativação. Cada fluxo com objetivo, momento de envio e uma mensagem. Rodam sem esforço do dono depois de configurados.
+- **Como a Oxford resolve:** e-mail marketing e gestão de CRM, dentro da frente de retenção.
+- **Argumentos a favor da Oxford (case):** case de Remarketing e mais de 50 lojas reestruturadas. Não citar taxa de abertura ou receita de e-mail, pois o site não traz esses dados.
+- **CTA:** "Quantos clientes recebem uma mensagem depois de comprar? Na Sessão Estratégica gratuita, a Oxford desenha os fluxos da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 28. Oferta além do desconto
+
+**Título sugerido:** Como criar uma oferta que vende sem baixar o preço
+
+- **Tese principal:** desconto vira vício e corrói a margem. Alternativas: kits, brindes, exclusividade, condição para a base de clientes, garantia e frete. Testar antes de aplicar em toda a loja.
+- **Como a Oxford resolve:** frente de inovação comercial e testes controlados de ofertas.
+- **Argumentos a favor da Oxford (case):** case de Receita (+21,6% no valor médio do pedido, +32,2% de receita no período).
+- **CTA:** "Só consegue vender com desconto? Na Sessão Estratégica gratuita, a Oxford mostra outras ofertas para a sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 29. Prova social e avaliações
+
+**Título sugerido:** Avaliações e prova social: como aumentar a confiança de quem nunca comprou da sua loja
+
+- **Tese principal:** quem não conhece a marca procura sinais de confiança: avaliações com foto, política de troca clara, selos, fotos de clientes. Cuidar do que a loja pode comprovar, sem inventar depoimentos.
+- **Como a Oxford resolve:** páginas e oferta preparadas para converter, com mensagem alinhada à persona.
+- **Argumentos a favor da Oxford (case):** a própria Oxford usa prints de resultados reais no site (usar como exemplo de prova verificável) e o histórico de mais de 50 lojas.
+- **CTA:** "Sua loja passa confiança em 5 segundos? Na Sessão Estratégica gratuita, a Oxford avalia a página da sua loja. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 30. Painel semanal de indicadores
+
+**Título sugerido:** Os 7 números que todo dono de e-commerce deveria olhar toda semana
+
+- **Tese principal:** faturamento, pedidos, ticket médio, taxa de conversão, custo por venda, margem e taxa de recompra. Menos métricas, mais decisão. Indicar onde achar cada número.
+- **Como a Oxford resolve:** relatórios em linguagem de negócio (faturamento, custo por venda e margem), não em alcance e curtidas.
+- **Argumentos a favor da Oxford (case):** case de Escala (R$340.910 em 30 dias, 1,47 mil pedidos).
+- **CTA:** "Seu relatório mostra vendas ou só curtidas? Na Sessão Estratégica gratuita, a Oxford mostra como acompanhar o que importa. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
+### 31. Como escolher uma agência de tráfego
+
+**Título sugerido:** Como escolher uma agência de tráfego para e-commerce: 8 perguntas antes de contratar
+
+- **Tese principal:** perguntar sobre método, relatórios, rastreamento, contrato, quem executa e como o resultado é medido. Desconfiar de promessa de resultado garantido. Post de fundo de funil, tom honesto.
+- **Como a Oxford resolve:** método com quatro frentes, execução com histórico e atendimento de apenas 5 novos e-commerces por mês.
+- **Argumentos a favor da Oxford (case):** mais de R$3 mi investidos em anúncios, mais de 50 lojas reestruturadas e case de Escala sustentada (R$3,1 mi, +625%).
+- **CTA:** "Está avaliando uma agência? Na Sessão Estratégica gratuita, você conhece o método da Oxford sem compromisso. Quero meu diagnóstico: https://www.oxfordmkt.com/#sessao"
+
 ---
 
 ## Modelo de bloco de CTA (padrão para todos os posts)
@@ -163,3 +343,8 @@ Todos vêm do site. Não inventar outros. Sempre manter o aviso: "Resultados de 
 - Trafius, fadiga de criativo: https://trafius.com.br/blog/como-evitar-fadiga-de-criativo-no-meta-ads
 - Ads Uploader, Conversions API vs Pixel: https://adsuploader.com/pt/blog/conversions-api-vs-meta-pixel
 - TI Inside, IA em e-commerces (Nuvemshop): https://tiinside.com.br/15/07/2026/72-dos-e-commerces-utilizam-ia-ativamente-aponta-nuvemshop/
+- Nuvemshop, Radar do E-commerce D2C (Pix, ticket médio, frete grátis): https://www.nuvemshop.com.br/radar-ecommerce-d2c/2026/outubro
+- Nuvemshop, tendências do e-commerce 2026: https://nuvemshop.com.br/blog/tendencias-do-ecommerce/
+- Central do Varejo, ticket médio e LTV no 1º semestre de 2026: https://centraldovarejo.com.br/e-commerce-brasileiro-cresce-169-no-primeiro-semestre-de-2026-mas-consumidor-gasta-menos-por-compra/
+- Yampi, relatório de e-commerce (tráfego das redes sociais): https://www.yampi.com.br/blog/wp-content/uploads/2026/01/ebook-report-2-compactado-1_compressed-1.pdf
+- Google, Performance Max com feed do Merchant Center: https://support.google.com/google-ads/answer/13776350
