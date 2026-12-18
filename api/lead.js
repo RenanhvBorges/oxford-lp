@@ -7,6 +7,8 @@
 //   CRM_API_KEY      chave "oxk_..." gerada no CRM em Configurações → API
 //   CRM_PIPELINE_ID  opcional: funil onde abrir um negócio para cada lead
 //   CRM_STAGE_ID     opcional: estágio inicial desse negócio (obrigatório junto com o funil)
+//   SUPABASE_URL / SUPABASE_ANON_KEY  opcionais: contingência. Se o CRM falhar, o lead é salvo
+//                    na tabela pending_leads (a chave anon só consegue inserir nela, por RLS)
 
 const LABELS = {
   dificuldade: {
@@ -65,7 +67,9 @@ const STORE_HANDLE_RE = /^@[A-Za-z0-9._]{2,30}$/;
 const STORE_DOMAIN_RE = /^(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(:\d+)?([/?#]\S*)?$/i;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const CRM_TIMEOUT_MS = 8000;
+const CRM_TIMEOUT_MS = 5000;
+const RETRY_DELAY_MS = 400;
+const PENDING_TIMEOUT_MS = 3000;
 
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -85,9 +89,10 @@ module.exports = async function handler(req, res) {
     return isHtmlForm ? redirect(res, '/#sessao') : send(res, 422, { ok: false, error: lead.error });
   }
 
+  const startedAt = Date.now();
   const { CRM_API_URL, CRM_API_KEY, CRM_PIPELINE_ID, CRM_STAGE_ID } = process.env;
   if (!CRM_API_URL || !CRM_API_KEY) {
-    console.error('[lead] CRM_API_URL ou CRM_API_KEY não configurados.');
+    console.error(JSON.stringify({ tag: 'lead_falha', etapa: 'config', erro: 'CRM_API_URL ou CRM_API_KEY não configurados' }));
     return failure(res, isHtmlForm, 503);
   }
   const crm = crmClient(CRM_API_URL.replace(/\/+$/, ''), CRM_API_KEY);
@@ -98,18 +103,25 @@ module.exports = async function handler(req, res) {
   const removeTags = [lead.qualified ? TAG_NAO_QUALIFICADO : TAG_QUALIFICADO];
   await ensureTagsInCatalog(crm, tags);
 
+  const contactBody = {
+    name: lead.nome,
+    email: lead.email,
+    phone: lead.phone,
+    tags,
+    remove_tags: removeTags,
+    custom_fields: lead.customFields,
+  };
+
   let contact;
   try {
-    contact = await crm('POST', '/api/v1/contacts?upsert=email', {
-      name: lead.nome,
-      email: lead.email,
-      phone: lead.phone,
-      tags,
-      remove_tags: removeTags,
-      custom_fields: lead.customFields,
-    });
+    // O upsert por e-mail é idempotente, então repetir é seguro
+    contact = await withRetry(() => crm('POST', '/api/v1/contacts?upsert=email', contactBody));
   } catch (err) {
-    console.error('[lead] falha ao gravar o contato no CRM:', err.message);
+    logFailure('contato_nao_gravado', err, lead, Date.now() - startedAt);
+    // Contingência: guarda o lead para não se perder. Se isso funcionar, o visitante vê sucesso,
+    // porque o contato será recuperado depois (ver pending_leads).
+    const saved = await savePendingLead(contactBody, lead, err);
+    if (saved) return success(res, isHtmlForm, lead.qualified);
     return failure(res, isHtmlForm, 502);
   }
 
@@ -118,12 +130,89 @@ module.exports = async function handler(req, res) {
     try {
       await openDealIfNeeded(crm, contact.id, lead, CRM_PIPELINE_ID, CRM_STAGE_ID);
     } catch (err) {
-      console.error('[lead] contato salvo, mas o negócio não foi criado:', err.message);
+      logFailure('negocio_nao_criado', err, lead, Date.now() - startedAt);
     }
   }
 
+  console.log(JSON.stringify({ tag: 'lead_ok', crm_id: contact && contact.id, event_id: lead.customFields.lp_event_id, ms: Date.now() - startedAt }));
   return success(res, isHtmlForm, lead.qualified);
 };
+
+// Repete uma vez quando o erro é passageiro: timeout, falha de rede ou 5xx. Erro 4xx (chave
+// inválida, dado recusado) não melhora tentando de novo.
+async function withRetry(fn) {
+  try {
+    return await fn();
+  } catch (err) {
+    const transient = err.timeout || !err.status || err.status >= 500;
+    if (!transient) throw err;
+    await new Promise((r) => setTimeout(r, RETRY_DELAY_MS));
+    return fn();
+  }
+}
+
+// Grava o lead que o CRM não aceitou em pending_leads (Supabase REST, chave anon só com INSERT).
+// Guarda o corpo exato que seria enviado ao CRM, para o reenvio ser só repetir o POST.
+async function savePendingLead(contactBody, lead, err) {
+  const { SUPABASE_URL, SUPABASE_ANON_KEY } = process.env;
+  if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
+    console.error(JSON.stringify({ tag: 'lead_pendente_falha', erro: 'SUPABASE_URL ou SUPABASE_ANON_KEY não configurados' }));
+    return false;
+  }
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), PENDING_TIMEOUT_MS);
+  try {
+    const res = await fetch(SUPABASE_URL.replace(/\/+$/, '') + '/rest/v1/pending_leads', {
+      method: 'POST',
+      headers: {
+        apikey: SUPABASE_ANON_KEY,
+        Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
+        'Content-Type': 'application/json',
+        Prefer: 'return=minimal',
+      },
+      body: JSON.stringify({
+        name: lead.nome,
+        email: lead.email,
+        phone: lead.phone,
+        event_id: lead.customFields.lp_event_id || null,
+        error: String(err && err.message || err).slice(0, 500),
+        payload: contactBody,
+      }),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) throw new Error('HTTP ' + res.status + ' ' + (await res.text().catch(() => '')).slice(0, 200));
+    console.log(JSON.stringify({ tag: 'lead_pendente_salvo', event_id: lead.customFields.lp_event_id || null }));
+    return true;
+  } catch (e) {
+    console.error(JSON.stringify({ tag: 'lead_pendente_falha', event_id: lead.customFields.lp_event_id || null, erro: e.message }));
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Uma linha JSON por falha, fácil de achar na Vercel (busque por "lead_falha"). Inclui o motivo
+// real (status e corpo da resposta do CRM, timeout ou erro de rede) e o event_id, que é o mesmo
+// enviado ao GTM/GA4 e gravado no contato. O e-mail vai mascarado para não expor dado pessoal.
+function logFailure(etapa, err, lead, ms) {
+  console.error(JSON.stringify({
+    tag: 'lead_falha',
+    etapa,
+    motivo: err.timeout ? 'timeout' : err.status ? 'http_' + err.status : 'rede',
+    status: err.status || null,
+    resposta: err.body || null,
+    erro: err.message,
+    causa: err.cause && (err.cause.code || err.cause.message) || null,
+    event_id: lead.customFields.lp_event_id || null,
+    email: maskEmail(lead.email),
+    ms,
+  }));
+}
+
+function maskEmail(email) {
+  const [user = '', domain = ''] = String(email).split('@');
+  return user.slice(0, 2) + '***@' + domain;
+}
 
 // Classifica o lead pelo que ele declarou. Devolve todos os critérios que falharam, não só o
 // primeiro, para o CRM mostrar por que o tráfego de cada campanha não qualifica.
@@ -219,8 +308,16 @@ function crmClient(baseUrl, apiKey) {
         signal: ctrl.signal,
       });
       const json = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(`${method} ${path.split('?')[0]} → ${res.status} ${json.error || ''}`.trim());
+      if (!res.ok) {
+        const err = new Error(`${method} ${path.split('?')[0]} → ${res.status} ${json.error || ''}`.trim());
+        err.status = res.status;
+        err.body = String(json.error || '').slice(0, 300);
+        throw err;
+      }
       return json.data;
+    } catch (err) {
+      if (err.name === 'AbortError') err.timeout = true;
+      throw err;
     } finally {
       clearTimeout(timer);
     }
